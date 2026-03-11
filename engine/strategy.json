@@ -1,0 +1,12 @@
+{
+    "tradeDate": "20190102",
+    "tradeDates": ["20220102", "20220103", "20220104"],
+    "dataPath": "/home/zxh/data",
+    "resultPath": "./",
+    "instrumentPath": "./instrument.csv",
+    "symbol": "GALAUSDT",
+    "tradeContent": {
+      "spot": ["GALAUSDT"],
+      "future": ["GALAUSDT"]
+    }
+}
